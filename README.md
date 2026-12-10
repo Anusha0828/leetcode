@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1748-sum-of-unique-elements](https://github.com/Anusha0828/leetcode/tree/master/1748-sum-of-unique-elements) |
 | [2325-decode-the-message](https://github.com/Anusha0828/leetcode/tree/master/2325-decode-the-message) |
 | [2670-find-the-distinct-difference-array](https://github.com/Anusha0828/leetcode/tree/master/2670-find-the-distinct-difference-array) |
+| [2799-count-complete-subarrays-in-an-array](https://github.com/Anusha0828/leetcode/tree/master/2799-count-complete-subarrays-in-an-array) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Anusha0828/leetcode/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Anusha0828/leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
 ## Two Pointers
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/Anusha0828/leetcode/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2574-left-and-right-sum-differences](https://github.com/Anusha0828/leetcode/tree/master/2574-left-and-right-sum-differences) |
 | [2670-find-the-distinct-difference-array](https://github.com/Anusha0828/leetcode/tree/master/2670-find-the-distinct-difference-array) |
+| [2799-count-complete-subarrays-in-an-array](https://github.com/Anusha0828/leetcode/tree/master/2799-count-complete-subarrays-in-an-array) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Anusha0828/leetcode/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Anusha0828/leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
 ## Prefix Sum
@@ -275,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Anusha0828/leetcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Anusha0828/leetcode/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/Anusha0828/leetcode/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
+| [2799-count-complete-subarrays-in-an-array](https://github.com/Anusha0828/leetcode/tree/master/2799-count-complete-subarrays-in-an-array) |
 ## Matrix
 |  |
 | ------- |
